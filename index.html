@@ -133,7 +133,7 @@ a{color:inherit}
 .updw{padding:4px 20px 0}
 .upd{display:inline-flex!important;align-items:center;gap:6px;margin:0!important;padding:6px 14px;border-radius:999px;background:#EAF1E3;font-family:Assistant,sans-serif!important;font-size:14px!important;font-weight:700!important;color:#2C4530!important;line-height:1.3!important}
 .upd svg{flex:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.fam{align-self:stretch;margin-inline-end:-2px;background:url(family.jpg) no-repeat center/contain;min-height:220px;-webkit-mask-image:radial-gradient(ellipse 75% 75% at 50% 50%,#000 70%,transparent 100%);mask-image:radial-gradient(ellipse 75% 75% at 50% 50%,#000 70%,transparent 100%)}
+.fam{align-self:stretch;margin-inline-end:-2px;background:url(family_t.png) no-repeat center/contain;min-height:220px;-webkit-mask-image:radial-gradient(ellipse 75% 75% at 50% 50%,#000 70%,transparent 100%);mask-image:radial-gradient(ellipse 75% 75% at 50% 50%,#000 70%,transparent 100%)}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:18px 20px 10px}
 .chips::-webkit-scrollbar{display:none}
 .chips button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:44px;padding:0 15px;font-weight:700;font-size:15px;color:var(--muted)}
@@ -171,7 +171,7 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 </style>
 <section class="scr" id="home">
   <div class="hero3">
-    <div class="ht"><h1>גילוי וייצוג עצמי</h1><svg class="swash" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C60 2 140 2 197 7"/></svg><p>מידע מעשי לכל שלב בדרך.</p></div>
+    <div class="ht"><h1>גילוי <span>וייצוג עצמי</span></h1><svg class="swash" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C60 2 140 2 197 7"/></svg><p>מידע מעשי לכל שלב בדרך.</p></div>
     <div class="fam" role="img" aria-label="איור של הורים וילד"></div>
   </div>
   <div class="updw"><p class="upd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4.5h-4.5"/></svg>המידע מתעדכן ומתרחב כל הזמן</p></div>
@@ -579,6 +579,66 @@ h1,h2,h3{color:var(--ink)}
 .btn{background:var(--pill);color:var(--ink);border-radius:999px}
 .toInfo{color:var(--sageD)}
 .more{color:var(--sageD)}
+</style>
+<style id="wow">
+/* כיוון: עריכתי רך עם עומק — פסטלים חמים, שכבות ותנועה עדינה */
+html{background:#EFE9DF}
+.app{background:radial-gradient(120% 60% at 100% 0%,#FCEFE6 0%,rgba(252,239,230,0) 60%),radial-gradient(90% 50% at 0% 8%,#E3F0E7 0%,rgba(227,240,231,0) 60%),var(--bg)}
+.bar{background:rgba(251,248,243,.72);border-bottom-color:transparent}
+.bar.sc{border-bottom-color:var(--line)}
+/* גיבור */
+.hero3{margin:10px 14px 0;border-radius:34px;overflow:hidden;min-height:260px;background:linear-gradient(160deg,#FFF6EE 0%,#F3EBF8 45%,#E2F0EA 100%);box-shadow:0 24px 48px -30px rgba(31,42,77,.45),inset 0 0 0 1px rgba(255,255,255,.7)}
+.hero3::before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:-80px;top:-90px;background:radial-gradient(circle,#FAD3BF 0%,rgba(250,211,191,0) 70%)}
+.hero3::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;left:-90px;bottom:-120px;background:radial-gradient(circle,#BFE0D6 0%,rgba(191,224,214,0) 70%)}
+.hero3 .ht{padding:22px 20px 22px 0}
+.hero3{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)!important}.hero3 h1{font-size:clamp(28px,8vw,42px);line-height:1.05;letter-spacing:-.6px}
+.hero3 h1 span{display:block;color:var(--teal)}
+.fam{position:relative;z-index:1;min-height:250px;-webkit-mask-image:none;mask-image:none}
+.updw{padding:14px 20px 0}
+.upd{background:#fff!important;box-shadow:0 6px 16px -10px rgba(31,42,77,.4)}
+/* לשוניות הכרטיס */
+.chips{padding:18px 16px 10px}
+.chips button{box-shadow:0 4px 12px -8px rgba(31,42,77,.35)}
+.chips button[aria-selected=true]{background:linear-gradient(135deg,#1E4D57,#2E6B66);box-shadow:0 10px 20px -10px rgba(30,77,87,.7)}
+/* כרטיסים מתחלפים */
+.sc2{min-height:236px;border:0;border-radius:30px;position:relative;overflow:hidden;box-shadow:0 22px 40px -26px rgba(31,42,77,.5)}
+#sl0 .sc2{background:linear-gradient(150deg,#E4F2EA 0%,#FFFFFF 70%)}
+#sl1 .sc2{background:linear-gradient(150deg,#FCE6DC 0%,#FFFFFF 70%)}
+#sl2 .sc2{background:linear-gradient(150deg,#E2E9F7 0%,#FFFFFF 70%)}
+#sl3 .sc2{background:linear-gradient(150deg,#F0E6F7 0%,#FFFFFF 70%)}
+.sc2 .ar{width:128px;height:128px;filter:drop-shadow(0 12px 18px rgba(31,42,77,.18))}
+.sc2 .ar.g{border-radius:50%;border:4px solid #fff}
+.tag{background:#fff;color:var(--teal);box-shadow:0 4px 10px -6px rgba(31,42,77,.35)}
+.tbtn{background:linear-gradient(135deg,#1E4D57,#2E6B66);box-shadow:0 12px 22px -12px rgba(30,77,87,.8)}
+@media (max-width:380px){.sc2 .ar{width:92px;height:92px}}
+/* כותרות אזור */
+.sec3 h2{font-size:24px}
+/* אריחי מדריכים */
+.gt2{border:0;border-radius:26px;min-height:156px;background:linear-gradient(165deg,var(--bg2) 0%,#FFFFFF 78%);box-shadow:0 16px 30px -22px rgba(31,42,77,.45),inset 0 0 0 1px rgba(255,255,255,.8)}
+.gt2 .bl{justify-self:start;width:62px;height:62px;border-radius:20px;background:#fff;box-shadow:0 10px 20px -12px rgba(31,42,77,.4)}
+.gt2 .bl::before{display:none}
+.gt2 .bl svg{width:34px;height:34px}
+.gt2 .lbl{font-size:17.5px;font-weight:700}
+.gt2 .lbl svg{width:28px;height:28px;padding:6px;border-radius:50%;background:rgba(255,255,255,.9);stroke:var(--teal)}
+.tip{border-radius:22px;background:linear-gradient(135deg,#E3F0E3,#EEF5EA)}
+/* רשימות */
+.grp{border:0;border-radius:24px;box-shadow:0 16px 34px -26px rgba(31,42,77,.5),inset 0 0 0 1px var(--line)}
+.ri{border-radius:16px}
+/* סרגל לשוניות צף */
+.tabs{bottom:calc(10px + env(safe-area-inset-bottom));width:calc(100% - 24px);max-width:536px;border-radius:30px;border:1px solid rgba(231,225,214,.9);padding:6px;background:rgba(255,254,252,.88);box-shadow:0 18px 40px -18px rgba(31,42,77,.45)}
+.tabs button{border-radius:24px;min-height:58px}
+.tabs button+button::before{display:none}
+.tabs button[aria-current=page]{background:linear-gradient(135deg,#1E4D57,#2E6B66);color:#fff}
+.tabs button[aria-current=page] svg{fill:rgba(255,255,255,.18)}
+.tabs button[aria-current=page]::after{display:none}
+.scr{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+/* תנועה */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.scr:not([hidden])>*{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
+.scr:not([hidden])>*:nth-child(2){animation-delay:.06s}.scr:not([hidden])>*:nth-child(3){animation-delay:.12s}.scr:not([hidden])>*:nth-child(4){animation-delay:.18s}.scr:not([hidden])>*:nth-child(5){animation-delay:.24s}.scr:not([hidden])>*:nth-child(n+6){animation-delay:.3s}
+.press{transition:transform .18s ease-out,box-shadow .18s ease-out}
+@media (hover:hover){.gt2:hover,.sc2:hover{transform:translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){.scr:not([hidden])>*{animation:none}}
 </style>
 <div class="back" id="back"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sTitle" tabindex="-1">
